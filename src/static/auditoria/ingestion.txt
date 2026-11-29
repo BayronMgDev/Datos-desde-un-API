@@ -1,7 +1,7 @@
 ============================================================
        REPORTE DE AUDITORÍA — INGESTA COINGECKO
 ============================================================
-Fecha/Hora UTC  : 2026-11-28 14:45:32
+Fecha/Hora UTC  : 2026-11-29 14:45:49
 Fuente          : CoinGecko /coins/markets (top 100 por market cap)
 
 ── CONTEO DE REGISTROS ──────────────────────────────────
@@ -12,7 +12,7 @@ Fuente          : CoinGecko /coins/markets (top 100 por market cap)
   Solo en BD          : 73
 
 ── INTEGRIDAD ───────────────────────────────────────────
-  ⚠️  IDs solo en BD  : akash-network, bianrensheng, ravedao, pudgy-penguins, skyai, layerzero, hastra-prime, vechain, filecoin, hash-2
+  ⚠️  IDs solo en BD  : tradable-na-rent-financing-platform-sstn, filecoin, aerodrome-finance, iota, virtual-protocol, zebec-network, blockchain-capital, bitcoin-cash-sv, layerzero, adi-token
 
 ── TOP 10 POR MARKET CAP (BD) ───────────────────────────
   #  1  Bitcoin              id=bitcoin
@@ -22,8 +22,8 @@ Fuente          : CoinGecko /coins/markets (top 100 por market cap)
   #  5  USDC                 id=usd-coin
   #  6  XRP                  id=ripple
   #  7  Solana               id=solana
-  #  8  TRON                 id=tron
-  #  9  Figure Heloc         id=figure-heloc
+  #  8  Figure Heloc         id=figure-heloc
+  #  9  TRON                 id=tron
   # 10  Hyperliquid          id=hyperliquid
 
 ============================================================
