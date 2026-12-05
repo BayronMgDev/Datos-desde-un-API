@@ -1,12 +1,12 @@
 =================================================================
      REPORTE DE AUDITORÍA — PREPROCESAMIENTO EA2
 =================================================================
-Fecha/Hora UTC      : 2026-12-04 06:35:49
+Fecha/Hora UTC      : 2026-12-05 14:55:27
 Fuente              : src/db/ingestion.db (entorno cloud simulado)
 Motor de procesamiento: PySpark (local) + Pandas
 
 ── ESTADO INICIAL (antes de limpieza) ──────────────────────
-  Registros totales  : 173
+  Registros totales  : 174
   Columnas           : 16
   Duplicados         : 0
   Total nulos        : 0
@@ -25,37 +25,37 @@ Motor de procesamiento: PySpark (local) + Pandas
   ✔ Registros con precio <= 0 eliminados: 0
 
 ── ESTADO FINAL (después de limpieza) ──────────────────────
-  Registros limpios  : 173
+  Registros limpios  : 174
   Columnas finales   : 17
   Reducción          : 0 registros eliminados
 
 ── DISTRIBUCIÓN POR TIER ────────────────────────────────────
-  Top 100     : 122 monedas
+  Top 100     : 123 monedas
   Top 50      : 41 monedas
   Top 10      : 10 monedas
 
 ── TOP 10 MONEDAS LIMPIAS ───────────────────────────────────
-  #  1  Bitcoin               $     51,902.00  [Top 10]
-  #  2  Ethereum              $      1,555.34  [Top 10]
-  #  3  Tether                $          1.00  [Top 10]
+  #  1  Bitcoin               $     43,003.00  [Top 10]
+  #  2  Tether                $          1.00  [Top 10]
+  #  3  Ethereum              $      1,313.97  [Top 10]
   #  4  USDC                  $          1.00  [Top 10]
-  #  5  BNB                   $        509.95  [Top 10]
-  #  6  XRP                   $          0.84  [Top 10]
-  #  7  Solana                $         67.15  [Top 10]
+  #  5  BNB                   $        420.55  [Top 10]
+  #  6  XRP                   $          0.73  [Top 10]
+  #  7  Solana                $         55.47  [Top 10]
   #  8  Figure Heloc          $          1.04  [Top 10]
-  #  9  TRON                  $          0.28  [Top 10]
-  # 10  Zcash                 $        897.75  [Top 10]
+  #  9  TRON                  $          0.26  [Top 10]
+  # 10  Zcash                 $        801.41  [Top 10]
 
 ── ESTADÍSTICAS NUMÉRICAS (datos limpios) ───────────────────
        current_price    market_cap  total_volume  price_change_pct_24h           ath
-count     173.000000  1.730000e+02  1.730000e+02          1.730000e+02  1.730000e+02
-mean      369.334855  1.117103e+10  2.176922e+09          1.892889e+05  1.096296e+06
-std      3962.224163  8.180514e+10  1.445172e+10          2.489690e+06  1.440735e+07
+count     174.000000  1.740000e+02  1.740000e+02          1.740000e+02  1.740000e+02
+mean      313.457100  9.635583e+09  2.366094e+09          1.881972e+05  1.089995e+06
+std      3281.568761  6.805964e+10  1.547372e+10          2.482525e+06  1.436589e+07
 min         0.000001  1.625000e+08  0.000000e+00         -5.886390e+01  3.750000e-06
-25%         0.147769  5.061986e+08  6.709093e+06         -3.549500e+00  1.000000e+00
-50%         0.998465  7.052097e+08  4.357689e+07         -9.480000e-02  1.680000e+00
-75%         1.840000  1.824801e+09  2.101790e+08          7.569000e-01  2.044000e+01
-max     51902.000000  1.044258e+12  1.419282e+11          3.274676e+07  1.895000e+08
+25%         0.143118  4.781323e+08  9.491262e+06         -1.328712e+01  1.000000e+00
+50%         0.998561  6.706547e+08  4.968815e+07         -3.574000e-01  1.675000e+00
+75%         1.620000  1.661456e+09  2.266427e+08          2.661000e-01  2.031000e+01
+max     43003.000000  8.652122e+11  1.592514e+11          3.274676e+07  1.895000e+08
 
 =================================================================
 Fin del reporte.

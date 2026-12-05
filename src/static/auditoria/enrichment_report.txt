@@ -1,12 +1,12 @@
 =================================================================
      REPORTE DE AUDITORÍA — ENRIQUECIMIENTO EA3
 =================================================================
-Fecha/Hora UTC    : 2026-12-04 06:35:51
+Fecha/Hora UTC    : 2026-12-05 14:55:29
 Dataset base      : cleaned_data.csv / ingestion.db (EA2)
 
 ── CONTEO DE REGISTROS ──────────────────────────────────
-  Registros base (EA2)     : 173
-  Registros enriquecidos   : 173
+  Registros base (EA2)     : 174
+  Registros enriquecidos   : 174
   Columnas antes           : 17
   Columnas después         : 39
   Columnas nuevas añadidas : 22

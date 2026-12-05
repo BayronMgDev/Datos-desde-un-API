@@ -1,23 +1,23 @@
 ============================================================
        REPORTE DE AUDITORÍA — INGESTA COINGECKO
 ============================================================
-Fecha/Hora UTC  : 2026-12-04 06:34:59
+Fecha/Hora UTC  : 2026-12-05 14:54:42
 Fuente          : CoinGecko /coins/markets (top 100 por market cap)
 
 ── CONTEO DE REGISTROS ──────────────────────────────────
   Extraídos del API   : 100
-  Almacenados en BD   : 173
+  Almacenados en BD   : 174
   En común (API ∩ BD) : 100
   Solo en API         : 0
-  Solo en BD          : 73
+  Solo en BD          : 74
 
 ── INTEGRIDAD ───────────────────────────────────────────
-  ⚠️  IDs solo en BD  : skyai, ravedao, onyc, usx, monad, build-on, megausd, ether-fi, ethereum-name-service, blockchain-capital
+  ⚠️  IDs solo en BD  : celestia, ethereum-name-service, ether-fi, virtual-protocol, flare-networks, humanity, syrup, zebec-network, ravedao, kite-2
 
 ── TOP 10 POR MARKET CAP (BD) ───────────────────────────
   #  1  Bitcoin              id=bitcoin
-  #  2  Ethereum             id=ethereum
-  #  3  Tether               id=tether
+  #  2  Tether               id=tether
+  #  3  Ethereum             id=ethereum
   #  4  USDC                 id=usd-coin
   #  5  BNB                  id=binancecoin
   #  6  XRP                  id=ripple
