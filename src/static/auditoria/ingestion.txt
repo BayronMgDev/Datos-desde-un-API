@@ -1,7 +1,7 @@
 ============================================================
        REPORTE DE AUDITORÍA — INGESTA COINGECKO
 ============================================================
-Fecha/Hora UTC  : 2026-12-06 14:53:52
+Fecha/Hora UTC  : 2026-12-07 17:54:21
 Fuente          : CoinGecko /coins/markets (top 100 por market cap)
 
 ── CONTEO DE REGISTROS ──────────────────────────────────
@@ -12,7 +12,7 @@ Fuente          : CoinGecko /coins/markets (top 100 por market cap)
   Solo en BD          : 74
 
 ── INTEGRIDAD ───────────────────────────────────────────
-  ⚠️  IDs solo en BD  : megausd, onyc, celestia, pyth-network, ylds, billions-network, crvusd, janus-henderson-anemoy-treasury-fund, ethereum-name-service, tradable-apac-diversified-finance-provider-sstn
+  ⚠️  IDs solo en BD  : skyai, unibase, zebec-network, vechain, ravedao, spx6900, automatic-treasury-machine, tezos, adi-token, ousg
 
 ── TOP 10 POR MARKET CAP (BD) ───────────────────────────
   #  1  Bitcoin              id=bitcoin
