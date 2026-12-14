@@ -1,7 +1,7 @@
 ============================================================
        REPORTE DE AUDITORÍA — INGESTA COINGECKO
 ============================================================
-Fecha/Hora UTC  : 2026-12-13 20:37:29
+Fecha/Hora UTC  : 2026-12-14 23:55:23
 Fuente          : CoinGecko /coins/markets (top 100 por market cap)
 
 ── CONTEO DE REGISTROS ──────────────────────────────────
@@ -12,12 +12,12 @@ Fuente          : CoinGecko /coins/markets (top 100 por market cap)
   Solo en BD          : 74
 
 ── INTEGRIDAD ───────────────────────────────────────────
-  ⚠️  IDs solo en BD  : siren-2, tradable-na-rent-financing-platform-sstn, filecoin, floki, akedo, syrup, aptos, skyai, megausd, spiko-us-t-bills-money-market-fund
+  ⚠️  IDs solo en BD  : fetch-ai, ether-fi, blockchain-capital, dash, onyc, lab, bonk, aptos, adi-token, edgex
 
 ── TOP 10 POR MARKET CAP (BD) ───────────────────────────
   #  1  Bitcoin              id=bitcoin
-  #  2  Ethereum             id=ethereum
-  #  3  Tether               id=tether
+  #  2  Tether               id=tether
+  #  3  Ethereum             id=ethereum
   #  4  USDC                 id=usd-coin
   #  5  BNB                  id=binancecoin
   #  6  XRP                  id=ripple
