@@ -1,7 +1,7 @@
 ============================================================
        REPORTE DE AUDITORÍA — INGESTA COINGECKO
 ============================================================
-Fecha/Hora UTC  : 2026-12-14 23:55:23
+Fecha/Hora UTC  : 2026-12-16 01:44:43
 Fuente          : CoinGecko /coins/markets (top 100 por market cap)
 
 ── CONTEO DE REGISTROS ──────────────────────────────────
@@ -12,7 +12,7 @@ Fuente          : CoinGecko /coins/markets (top 100 por market cap)
   Solo en BD          : 74
 
 ── INTEGRIDAD ───────────────────────────────────────────
-  ⚠️  IDs solo en BD  : fetch-ai, ether-fi, blockchain-capital, dash, onyc, lab, bonk, aptos, adi-token, edgex
+  ⚠️  IDs solo en BD  : river, conflux-token, marscat-token, starknet, zebec-network, humanity, monad, audiera, blockstack, raydium
 
 ── TOP 10 POR MARKET CAP (BD) ───────────────────────────
   #  1  Bitcoin              id=bitcoin
