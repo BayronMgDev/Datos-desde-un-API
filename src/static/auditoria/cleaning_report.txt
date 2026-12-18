@@ -1,12 +1,12 @@
 =================================================================
      REPORTE DE AUDITORÍA — PREPROCESAMIENTO EA2
 =================================================================
-Fecha/Hora UTC      : 2026-12-17 12:06:08
+Fecha/Hora UTC      : 2026-12-18 11:47:46
 Fuente              : src/db/ingestion.db (entorno cloud simulado)
 Motor de procesamiento: PySpark (local) + Pandas
 
 ── ESTADO INICIAL (antes de limpieza) ──────────────────────
-  Registros totales  : 174
+  Registros totales  : 175
   Columnas           : 16
   Duplicados         : 0
   Total nulos        : 0
@@ -25,37 +25,37 @@ Motor de procesamiento: PySpark (local) + Pandas
   ✔ Registros con precio <= 0 eliminados: 0
 
 ── ESTADO FINAL (después de limpieza) ──────────────────────
-  Registros limpios  : 174
+  Registros limpios  : 175
   Columnas finales   : 17
   Reducción          : 0 registros eliminados
 
 ── DISTRIBUCIÓN POR TIER ────────────────────────────────────
-  Top 100     : 123 monedas
+  Top 100     : 124 monedas
   Top 50      : 41 monedas
   Top 10      : 10 monedas
 
 ── TOP 10 MONEDAS LIMPIAS ───────────────────────────────────
-  #  1  Bitcoin               $     45,698.00  [Top 10]
-  #  2  Ethereum              $      1,432.98  [Top 10]
+  #  1  Bitcoin               $     44,419.00  [Top 10]
+  #  2  Ethereum              $      1,439.74  [Top 10]
   #  3  Tether                $          1.00  [Top 10]
   #  4  USDC                  $          1.00  [Top 10]
-  #  5  BNB                   $        436.22  [Top 10]
-  #  6  XRP                   $          0.77  [Top 10]
-  #  7  Solana                $         57.03  [Top 10]
-  #  8  Figure Heloc          $          1.05  [Top 10]
+  #  5  BNB                   $        432.84  [Top 10]
+  #  6  XRP                   $          0.76  [Top 10]
+  #  7  Solana                $         55.23  [Top 10]
+  #  8  Figure Heloc          $          1.01  [Top 10]
   #  9  TRON                  $          0.28  [Top 10]
-  # 10  Hyperliquid           $         65.80  [Top 10]
+  # 10  Hyperliquid           $         63.67  [Top 10]
 
 ── ESTADÍSTICAS NUMÉRICAS (datos limpios) ───────────────────
        current_price    market_cap  total_volume  price_change_pct_24h           ath
-count     174.000000  1.740000e+02  1.740000e+02          1.740000e+02  1.740000e+02
-mean      329.215587  1.014811e+10  7.528356e+08          1.882036e+05  1.089995e+06
-std      3483.374358  7.221368e+10  4.750509e+09          2.482525e+06  1.436589e+07
+count     175.000000  1.750000e+02  1.750000e+02          1.750000e+02  1.750000e+02
+mean      319.427663  9.927151e+09  7.038248e+08          1.871263e+05  1.083767e+06
+std      3377.111971  7.014867e+10  4.399688e+09          2.475422e+06  1.432479e+07
 min         0.000001  1.625000e+08  0.000000e+00         -5.886390e+01  3.750000e-06
-25%         0.158226  4.951446e+08  5.634474e+06         -7.500000e-05  1.000000e+00
-50%         0.998610  6.799849e+08  2.994431e+07          1.446300e+00  1.675000e+00
-75%         1.655000  1.788279e+09  1.109384e+08          4.715575e+00  2.031000e+01
-max     45698.000000  9.196392e+11  4.951712e+10          3.274676e+07  1.895000e+08
+25%         0.159000  4.939252e+08  5.706412e+06         -1.265750e+00  1.000000e+00
+50%         0.998465  6.847235e+08  3.108640e+07         -1.400000e-03  1.670000e+00
+75%         1.635000  1.802696e+09  1.103789e+08          1.123600e+00  2.018000e+01
+max     44419.000000  8.939080e+11  4.772156e+10          3.274676e+07  1.895000e+08
 
 =================================================================
 Fin del reporte.
