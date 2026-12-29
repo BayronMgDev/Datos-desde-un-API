@@ -1,18 +1,18 @@
 ============================================================
        REPORTE DE AUDITORÍA — INGESTA COINGECKO
 ============================================================
-Fecha/Hora UTC  : 2026-12-28 15:08:02
+Fecha/Hora UTC  : 2026-12-29 14:14:38
 Fuente          : CoinGecko /coins/markets (top 100 por market cap)
 
 ── CONTEO DE REGISTROS ──────────────────────────────────
   Extraídos del API   : 100
-  Almacenados en BD   : 175
+  Almacenados en BD   : 176
   En común (API ∩ BD) : 100
   Solo en API         : 0
-  Solo en BD          : 75
+  Solo en BD          : 76
 
 ── INTEGRIDAD ───────────────────────────────────────────
-  ⚠️  IDs solo en BD  : pons, river, blockchain-capital, peanut-2-2, raydium, bonk, virtual-protocol, tezos, world-liberty-financial, usa
+  ⚠️  IDs solo en BD  : crvusd, decred, world-liberty-financial, ether-fi, kucoin-shares, aerodrome-finance, bitway, pyth-network, talus, vechain
 
 ── TOP 10 POR MARKET CAP (BD) ───────────────────────────
   #  1  Bitcoin              id=bitcoin

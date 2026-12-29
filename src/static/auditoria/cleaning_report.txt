@@ -1,12 +1,12 @@
 =================================================================
      REPORTE DE AUDITORÍA — PREPROCESAMIENTO EA2
 =================================================================
-Fecha/Hora UTC      : 2026-12-28 15:08:41
+Fecha/Hora UTC      : 2026-12-29 14:15:16
 Fuente              : src/db/ingestion.db (entorno cloud simulado)
 Motor de procesamiento: PySpark (local) + Pandas
 
 ── ESTADO INICIAL (antes de limpieza) ──────────────────────
-  Registros totales  : 175
+  Registros totales  : 176
   Columnas           : 16
   Duplicados         : 0
   Total nulos        : 0
@@ -25,37 +25,37 @@ Motor de procesamiento: PySpark (local) + Pandas
   ✔ Registros con precio <= 0 eliminados: 0
 
 ── ESTADO FINAL (después de limpieza) ──────────────────────
-  Registros limpios  : 175
+  Registros limpios  : 176
   Columnas finales   : 17
   Reducción          : 0 registros eliminados
 
 ── DISTRIBUCIÓN POR TIER ────────────────────────────────────
-  Top 100     : 124 monedas
+  Top 100     : 125 monedas
   Top 50      : 41 monedas
   Top 10      : 10 monedas
 
 ── TOP 10 MONEDAS LIMPIAS ───────────────────────────────────
-  #  1  Bitcoin               $     48,533.00  [Top 10]
-  #  2  Ethereum              $      1,539.46  [Top 10]
+  #  1  Bitcoin               $     48,268.00  [Top 10]
+  #  2  Ethereum              $      1,547.30  [Top 10]
   #  3  Tether                $          1.00  [Top 10]
   #  4  USDC                  $          1.00  [Top 10]
-  #  5  BNB                   $        457.57  [Top 10]
-  #  6  XRP                   $          0.76  [Top 10]
-  #  7  Solana                $         58.99  [Top 10]
-  #  8  Figure Heloc          $          1.06  [Top 10]
-  #  9  TRON                  $          0.28  [Top 10]
-  # 10  Hyperliquid           $         68.55  [Top 10]
+  #  5  BNB                   $        458.60  [Top 10]
+  #  6  XRP                   $          0.75  [Top 10]
+  #  7  Solana                $         59.44  [Top 10]
+  #  8  Figure Heloc          $          1.01  [Top 10]
+  #  9  TRON                  $          0.29  [Top 10]
+  # 10  Hyperliquid           $         67.50  [Top 10]
 
 ── ESTADÍSTICAS NUMÉRICAS (datos limpios) ───────────────────
        current_price    market_cap  total_volume  price_change_pct_24h           ath
-count     175.000000  1.750000e+02  1.750000e+02          1.750000e+02  1.750000e+02
-mean      344.285259  1.053435e+10  5.146808e+08          1.871253e+05  1.083767e+06
-std      3685.741371  7.637508e+10  3.175047e+09          2.475422e+06  1.432479e+07
+count     176.000000  1.760000e+02  1.760000e+02          1.760000e+02  1.760000e+02
+mean      341.174003  1.044437e+10  4.788185e+08          1.860652e+05  1.077609e+06
+std      3655.437261  7.572168e+10  2.940795e+09          2.468379e+06  1.428403e+07
 min         0.000001  1.625000e+08  0.000000e+00         -5.886390e+01  3.750000e-06
-25%         0.150810  4.954311e+08  5.168514e+06         -3.414550e+00  1.000000e+00
-50%         0.997776  6.736360e+08  2.568568e+07         -4.910000e-01  1.670000e+00
-75%         1.485000  1.733582e+09  9.253864e+07          3.105000e-02  2.018000e+01
-max     48533.000000  9.773676e+11  3.347706e+10          3.274676e+07  1.895000e+08
+25%         0.154861  4.956424e+08  5.216342e+06         -3.908500e-01  1.000000e+00
+50%         0.998277  6.706547e+08  2.783340e+07          8.200000e-03  1.675000e+00
+75%         1.535000  1.808231e+09  8.734682e+07          1.858025e+00  2.005000e+01
+max     48268.000000  9.713143e+11  3.126015e+10          3.274676e+07  1.895000e+08
 
 =================================================================
 Fin del reporte.
