@@ -1,7 +1,7 @@
 ============================================================
        REPORTE DE AUDITORÍA — INGESTA COINGECKO
 ============================================================
-Fecha/Hora UTC  : 2026-12-29 14:14:38
+Fecha/Hora UTC  : 2026-12-30 13:25:08
 Fuente          : CoinGecko /coins/markets (top 100 por market cap)
 
 ── CONTEO DE REGISTROS ──────────────────────────────────
@@ -12,7 +12,7 @@ Fuente          : CoinGecko /coins/markets (top 100 por market cap)
   Solo en BD          : 76
 
 ── INTEGRIDAD ───────────────────────────────────────────
-  ⚠️  IDs solo en BD  : crvusd, decred, world-liberty-financial, ether-fi, kucoin-shares, aerodrome-finance, bitway, pyth-network, talus, vechain
+  ⚠️  IDs solo en BD  : bitcoin-cash-sv, lab, audiera, talus, aerodrome-finance, world-liberty-financial, marscat-token, dash, vechain, layerzero
 
 ── TOP 10 POR MARKET CAP (BD) ───────────────────────────
   #  1  Bitcoin              id=bitcoin
@@ -24,7 +24,7 @@ Fuente          : CoinGecko /coins/markets (top 100 por market cap)
   #  7  Solana               id=solana
   #  8  Figure Heloc         id=figure-heloc
   #  9  TRON                 id=tron
-  # 10  Hyperliquid          id=hyperliquid
+  # 10  Zcash                id=zcash
 
 ============================================================
 Fin del reporte.
