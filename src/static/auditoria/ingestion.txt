@@ -1,7 +1,7 @@
 ============================================================
        REPORTE DE AUDITORÍA — INGESTA COINGECKO
 ============================================================
-Fecha/Hora UTC  : 2026-12-31 13:40:34
+Fecha/Hora UTC  : 2027-01-01 14:11:46
 Fuente          : CoinGecko /coins/markets (top 100 por market cap)
 
 ── CONTEO DE REGISTROS ──────────────────────────────────
@@ -12,7 +12,7 @@ Fuente          : CoinGecko /coins/markets (top 100 por market cap)
   Solo en BD          : 76
 
 ── INTEGRIDAD ───────────────────────────────────────────
-  ⚠️  IDs solo en BD  : bonk, talus, zebec-network, pudgy-penguins, syrup, crvusd, lab, monad, spx6900, blockchain-capital
+  ⚠️  IDs solo en BD  : marscat-token, official-trump, velvet, humanity, world-liberty-financial, apxusd, pudgy-penguins, tradable-na-rent-financing-platform-sstn, chiliz, audiera
 
 ── TOP 10 POR MARKET CAP (BD) ───────────────────────────
   #  1  Bitcoin              id=bitcoin
